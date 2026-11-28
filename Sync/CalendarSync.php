@@ -205,6 +205,9 @@ final class CalendarSync
             if ($this->settings->ntfyToken !== '') {
                 $headers['Authorization'] = 'Bearer ' . $this->settings->ntfyToken;
             }
+            if ($this->settings->ntfyIcon !== '') {
+                $headers['Icon'] = $this->settings->ntfyIcon;
+            }
             $this->http->request('POST', $this->settings->ntfyUrl . '/' . rawurlencode($this->settings->ntfyTopic), [
                 'headers' => $headers,
                 'body' => $message,

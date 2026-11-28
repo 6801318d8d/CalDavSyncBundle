@@ -17,6 +17,7 @@ namespace KimaiPlugin\CalDavSyncBundle\Sync;
  *   CALDAV_SYNC_NTFY_URL       ntfy server for failure alerts (optional), e.g. https://ntfy.example.com
  *   CALDAV_SYNC_NTFY_TOPIC     its topic (default kimai-alerts)
  *   CALDAV_SYNC_NTFY_TOKEN     its access token (optional)
+ *   CALDAV_SYNC_NTFY_ICON      URL of a JPEG or PNG shown as the alerts' icon (optional)
  */
 final class Settings
 {
@@ -32,6 +33,7 @@ final class Settings
     public readonly string $ntfyUrl;
     public readonly string $ntfyTopic;
     public readonly string $ntfyToken;
+    public readonly string $ntfyIcon;
 
     public function __construct()
     {
@@ -49,6 +51,7 @@ final class Settings
         $this->ntfyUrl = rtrim(self::env('CALDAV_SYNC_NTFY_URL'), '/');
         $this->ntfyTopic = self::env('CALDAV_SYNC_NTFY_TOPIC', 'kimai-alerts');
         $this->ntfyToken = self::env('CALDAV_SYNC_NTFY_TOKEN');
+        $this->ntfyIcon = self::env('CALDAV_SYNC_NTFY_ICON');
     }
 
     public function isConfigured(): bool

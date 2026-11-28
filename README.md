@@ -50,6 +50,7 @@ Environment variables of the Kimai process (for Docker, the `environment` of the
 | `CALDAV_SYNC_NTFY_URL` | An [ntfy](https://ntfy.sh) server to be told when the copy fails and when it works again (optional) |
 | `CALDAV_SYNC_NTFY_TOPIC` | Its topic (default `kimai-alerts`) |
 | `CALDAV_SYNC_NTFY_TOKEN` | Access token for the topic, if the server needs one |
+| `CALDAV_SYNC_NTFY_ICON` | URL of a JPEG or PNG the ntfy apps show as the alert's icon (optional) |
 
 Calendar addresses of some servers:
 
