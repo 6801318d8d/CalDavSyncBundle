@@ -3,7 +3,7 @@
     "description": "Copy finished Kimai timesheets into any CalDAV calendar (one way), as they are saved",
     "homepage": "https://github.com/6801318d8d/CalDavSyncBundle",
     "type": "kimai-plugin",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "license": "MIT",
     "authors": [
         {
